@@ -1,0 +1,7 @@
+﻿Method,TaskType,Task_CN,Count,Migrated,Migration_rate,Mean_latency_ms,Mean_wait_h,SLA_violations
+Baseline,RealTimeInference,实时推理,16723,0,0.0,5.0,0.0,0
+Baseline,BatchInference,批量推理,16717,0,0.0,5.0,0.0,0
+Baseline,AITraining,AI训练,16558,0,0.0,5.0,0.011837178403188792,0
+CarbonAware,RealTimeInference,实时推理,16723,0,0.0,5.0,0.0,0
+CarbonAware,BatchInference,批量推理,16717,0,0.0,5.0,0.2881497876413232,0
+CarbonAware,AITraining,AI训练,16558,24,0.0014494504167169948,5.051757458630269,1.3694890687281072,0

@@ -1,0 +1,2 @@
+﻿n_tasks,region_diff_n,start_diff_n,identical_n,greedy_migrations,mip_migrations,greedy_objective,mip_objective,greedy_max_util,mip_max_util,note
+538,5,0,533,3,2,1675.0,1558.0,0.9996549344375156,0.989889579020016,538 tasks: only region assignment differs on 5 AI-training tasks; start times identical.

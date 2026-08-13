@@ -1,0 +1,32 @@
+{
+  "policy_array": [
+    0.06891908382680013,
+    0.48098162901693187,
+    0.3232680359443217,
+    0.12683125121194627,
+    0.10032728097766064,
+    0.9595089562001804,
+    0.7864056806122991
+  ],
+  "gc_keep": 0.5401309123910643,
+  "peak_discharge": 0.2898772390500451,
+  "mig_min_gain": 0.08291245444898393,
+  "metrics": {
+    "scenario": "Medium|TOU_Original|Baseline",
+    "policy": "MOEA_D_Best",
+    "total_net_cost_CNY": -405388500.5117823,
+    "total_carbon_tCO2": 18586.03262227698,
+    "mean_latency_norm": 0.11575094046269753,
+    "qos_penalty": 0.3754916994466298,
+    "sla_violations": 0,
+    "mean_wait_h": 0.3754916994466298,
+    "renewable_utilization": 0.6431359734468273,
+    "peak_regional_net_import_MW": 27.637418525225996,
+    "peak_system_net_import_MW": 48.33291489272358,
+    "n_migrations": 0,
+    "migration_rate": 0.0,
+    "carbon_cap_ok": 1,
+    "storage_objective": 6099726233.775383,
+    "matrix_key": "Medium|TOU_Original|Baseline::MOEA_D_Best"
+  }
+}

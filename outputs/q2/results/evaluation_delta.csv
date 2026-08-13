@@ -1,0 +1,2 @@
+﻿Method,Baseline,renewable_utilization_delta_pp,AI_attr_carbon_tCO2_improve_pct,AI_attr_sell_CNY_improve_pct,AI_attr_net_CNY_improve_pct,F4_curtail_MWh_improve_pct,mean_latency_ms_delta,migration_rate_delta,n_migrations_delta,topsis_closeness_delta
+CarbonAware,Baseline,1.1036143596123926,100.0,93.90713288793617,93.90863714930529,3.4396341059024103,0.017140685627425434,0.0004800192007680307,24.0,0.5162187254574031

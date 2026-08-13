@@ -1,0 +1,24 @@
+{
+  "GPU_Hour_Gini": 0.28570381551221224,
+  "GPU_Demand_Gini": 0.2838445707853843,
+  "GPU_Hour_HHI": 0.21367471020175138,
+  "Top3_GPU_HourShare_%": 75.02094849353271,
+  "East_ABC_GPU_HourShare_%": 24.979051506467282,
+  "West_DEF_GPU_HourShare_%": 75.02094849353271,
+  "RegionHourShare_Mean": {
+    "RegionA": 0.0933711921815616,
+    "RegionB": 0.0906324467859884,
+    "RegionC": 0.07886264060263135,
+    "RegionD": 0.3023505929564282,
+    "RegionE": 0.21772918460284876,
+    "RegionF": 0.21705394287054172
+  },
+  "RegionHourShare_CV": {
+    "RegionA": 0.9099770032100971,
+    "RegionB": 0.9510027031613123,
+    "RegionC": 1.0273130820913363,
+    "RegionD": 0.5491178893071178,
+    "RegionE": 0.6829550623138108,
+    "RegionF": 0.6958657912732858
+  }
+}

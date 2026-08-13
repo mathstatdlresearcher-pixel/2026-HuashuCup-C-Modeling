@@ -1,0 +1,43 @@
+{
+  "greedy": {
+    "n_tasks": 538,
+    "n_scheduled": 538,
+    "n_failed": 0,
+    "failed_ids": [],
+    "success_rate": 1.0,
+    "migration_rate": 0.0055762081784386614,
+    "mean_latency_ms": 5.111524163568773,
+    "mean_wait_h": 0.0,
+    "sla_violations": 0,
+    "tail_tasks_past_2399": 68,
+    "max_utilization": 0.9996549344375156,
+    "seed_prior": true,
+    "overlap_model": "fractional_gpu_hour",
+    "objective": 27.8,
+    "method": "Greedy"
+  },
+  "mip": {
+    "method": "MIP",
+    "success": true,
+    "n_tasks": 538,
+    "n_scheduled": 538,
+    "n_failed": 0,
+    "failed_ids": [],
+    "migration_rate": 0.0037174721189591076,
+    "mean_latency_ms": 5.048327137546468,
+    "mean_wait_h": 0.0,
+    "sla_violations": 0,
+    "objective": 27.36,
+    "mip_solver_objective": 27.360000000000003,
+    "tail_tasks_past_2399": 68,
+    "max_utilization": 0.9971359558316102,
+    "status": 0,
+    "elapsed_sec": 8.718605041503906,
+    "n_vars": 34229,
+    "n_eq": 538,
+    "n_ub": 360,
+    "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+    "objective_rounded": 27.360000000000003
+  },
+  "objective_improvement": 0.015827338129496448
+}

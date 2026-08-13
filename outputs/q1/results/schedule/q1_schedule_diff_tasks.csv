@@ -1,0 +1,5 @@
+﻿TaskID,TaskType_Greedy,SourceRegion_Greedy,ExecRegion_Greedy,ExecRegion_MIP,ArrivalHour_Greedy,StartHour_Greedy,GPU_Demand_Greedy,Latency_ms_Greedy,Latency_ms_MIP,Migrated_Greedy,Migrated_MIP
+44983,AITraining,RegionF,RegionF,RegionE,2384,2384.0,80,5,18,0,1
+18325,AITraining,RegionF,RegionD,RegionF,2385,2385.0,58,25,5,1,0
+22937,AITraining,RegionF,RegionD,RegionF,2386,2386.0,52,25,5,1,0
+36260,AITraining,RegionF,RegionD,RegionE,2378,2378.0,85,25,18,1,1

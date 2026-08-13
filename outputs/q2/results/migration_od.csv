@@ -1,0 +1,10 @@
+﻿SourceRegion,ExecRegion,TaskType,Count
+RegionD,RegionC,AITraining,1
+RegionE,RegionA,AITraining,1
+RegionE,RegionB,AITraining,1
+RegionE,RegionC,AITraining,3
+RegionE,RegionF,AITraining,2
+RegionF,RegionB,AITraining,1
+RegionF,RegionC,AITraining,2
+RegionF,RegionD,AITraining,8
+RegionF,RegionE,AITraining,5
